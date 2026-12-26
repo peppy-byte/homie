@@ -1,0 +1,43 @@
+homie:
+  # 服务器IP
+  ip: 127.0.0.1
+  username: root
+  password: root
+server:
+  port: 8080
+  servlet:
+    context-path: /iot
+spring:
+  application:
+    name: homie-iot
+  # MySQL
+  datasource:
+    url: jdbc:mysql://${homie.ip}:3306/homie_iot
+    username: ${homie.username}
+    password: ${homie.password}
+    # HikariCP
+    hikari:
+      pool-name: ${spring.application.name}-mysql
+      minimum-idle: 2
+      maximum-pool-size: 10
+      connection-timeout: 5000
+      validation-timeout: 2000
+      idle-timeout: 300000
+      max-lifetime: 1800000
+  data:
+    redis:
+      host: ${homie.ip}
+      port: 6379
+      database: 3
+      password: ${homie.password}
+      connect-timeout: 3s
+      timeout: 2s
+      # Lettuce
+      lettuce:
+        pool:
+          enabled: true
+          min-idle: 1
+          max-idle: 4
+          max-active: 8
+          max-wait: 2s
+          time-between-eviction-runs: 30s

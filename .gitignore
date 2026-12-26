@@ -1,0 +1,54 @@
+### Maven / Gradle / Java ###
+HELP.md
+target/
+.mvn/wrapper/maven-wrapper.jar
+.gradle/
+build/
+out/
+*.class
+*.hprof
+!**/src/main/**/target/
+!**/src/test/**/target/
+!**/src/main/**/build/
+!**/src/test/**/build/
+!**/src/main/**/out/
+!**/src/test/**/out/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea/
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+**/nbproject/private/
+nbbuild/
+nbdist/
+.nb-gradle/
+
+### VS Code ###
+.vscode/
+
+### Dependencies and distribution ###
+node_modules/
+dist/
+
+### Logs and temporary files ###
+logs/
+*.log
+*.tmp
+*.swp
+
+### macOS / Windows ###
+.DS_Store
+Thumbs.db
+Desktop.ini
